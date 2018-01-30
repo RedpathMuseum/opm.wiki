@@ -1,7 +1,6 @@
 # Installing packages with YUM
 1. Run the following commands:
 **sudo yum install epel-release**
-
 **sudo yum install nginx**
 **sudo yum install python34**
 **sudo yum install uwsgi**
