@@ -39,5 +39,6 @@ source /var/www/my_venvs/new_venv_name/bin/activate
 
 6. Install python dependencies in new venv:
 * Go to the requirements.txt file and run this comman run:
+
 **pip install -r requirements.txt**
 
