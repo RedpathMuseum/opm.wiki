@@ -16,3 +16,4 @@ VM Setup
 
 Networking set up
 Inside Virtual Box go to File->Preferences->Network
+![PF](https://user-images.githubusercontent.com/11409681/35549603-53f89aa8-0554-11e8-8002-18dbad7b5ace.JPG)
