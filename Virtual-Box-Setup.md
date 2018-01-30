@@ -1,4 +1,4 @@
-# Deployment/Production Environment Setup
+# Virtual Box Setup
 
 ## Prerequisites:
 1. Oracle VirtualBox
