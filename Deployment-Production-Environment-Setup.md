@@ -20,5 +20,5 @@ Networking set up
 ![PF](https://user-images.githubusercontent.com/11409681/35549603-53f89aa8-0554-11e8-8002-18dbad7b5ace.JPG)
 3. Go back to the home view of VirtualBox, Right click on your VM, Select Settings, and click on Network.
 4. Select the NAT Network you just created as shown below
-5. https://user-images.githubusercontent.com/11409681/35549776-36cd1dfe-0555-11e8-8a8a-cb8048509b4b.JPG
+5. ![Nat2VM](https://user-images.githubusercontent.com/11409681/35549776-36cd1dfe-0555-11e8-8a8a-cb8048509b4b.JPG)
 
